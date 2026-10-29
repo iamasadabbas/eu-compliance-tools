@@ -22,10 +22,9 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ fontSize: 30, color: "#818cf8", marginBottom: 20 }}>{SITE_NAME}</div>
-        <div style={{ fontSize: 58, fontWeight: 700, lineHeight: 1.1 }}>
-          EU Compliance
-          <br />
-          Label & Statement Tools
+        <div style={{ display: "flex", flexDirection: "column", fontSize: 58, fontWeight: 700, lineHeight: 1.1 }}>
+          <span>EU Compliance</span>
+          <span>Label &amp; Statement Tools</span>
         </div>
         <div style={{ fontSize: 24, color: "#cbd5e1", marginTop: 24 }}>
           GPSR labels, marketplace safety blocks, and BFSG/EAA statements
